@@ -1,5 +1,33 @@
-# homebrew-tap
+# WLKR.SI Homebrew tap
 
 [![Part of WLKR.SI](https://wlkr.si/badge.svg)](https://wlkr.si)
 
-Homebrew formulae for WLKR.SI tools. brew install wlkr-si/tap/&lt;name>
+## Knell
+
+[Knell](https://wlkr.si/knell) is an auto clicker for Apple silicon Macs running macOS 15 or later. The cask installs the signed, notarized app from the [official release](https://github.com/wlkr-si/knell/releases/latest).
+
+```sh
+brew install --cask wlkr-si/tap/knell
+```
+
+Open Knell from Applications and follow the [setup instructions](https://github.com/wlkr-si/knell#try-it). If you already have a manual install, quit Knell and move that copy aside before switching to Homebrew.
+
+```sh
+brew upgrade --cask wlkr-si/tap/knell
+```
+
+## Agents View
+
+[Agents View](https://github.com/wlkr-si/agents-view) is a local editor and source browser for AGENTS.md files.
+
+```sh
+brew install wlkr-si/tap/agents-view
+```
+
+## Publishing a Knell update
+
+On a Mac with Xcode and GitHub CLI, run `./scripts/update-knell.sh` from this checkout after publishing a stable Knell release. It verifies the ZIP checksum, app version, signing team and notarization before updating the cask. It leaves the commit and push to you.
+
+Review the two changed fields in [Casks/knell.rb](Casks/knell.rb). After publishing, refresh the tap with `brew update` and check it with `brew audit --strict --online --cask wlkr-si/tap/knell` and `brew livecheck --cask wlkr-si/tap/knell`.
+
+[Report a packaging issue](https://github.com/wlkr-si/homebrew-tap/issues) · [Report a Knell issue](https://github.com/wlkr-si/knell/issues)
