@@ -1,6 +1,6 @@
 cask "knell" do
-  version "1.0.0"
-  sha256 "1eed966c30763c7c5a0afdad1323762e731740096c18d382923f1a1a4d3a7de7"
+  version "1.1.0"
+  sha256 "93c6fd8060c928f4a926206d7eec87e5a6d2c2d7b8292a6b6d557a114e09b526"
 
   url "https://github.com/wlkr-si/knell/releases/download/v#{version}/Knell-#{version}-macos-arm64.zip"
   name "Knell"
