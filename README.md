@@ -1,7 +1,5 @@
 # WLKR.SI Homebrew tap
 
-[![Part of WLKR.SI](https://wlkr.si/badge.svg)](https://wlkr.si)
-
 ## Knell
 
 [Knell](https://wlkr.si/knell) is an auto clicker for Apple silicon Macs running macOS 15 or later. The cask installs the signed, notarized app from the [official release](https://github.com/wlkr-si/knell/releases/latest).
