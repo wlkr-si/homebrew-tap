@@ -22,6 +22,16 @@ brew upgrade --cask wlkr-si/tap/knell
 brew install wlkr-si/tap/agents-view
 ```
 
+## Lull
+
+[Lull](https://github.com/wlkr-si/lull) covers an unused Mac with painted worlds lit by the real sun and moon. It needs Apple silicon and macOS 15 or later.
+
+```sh
+brew install wlkr-si/tap/lull
+```
+
+Then run `lull start`, and `lull login on` to open it whenever you sign in. Before uninstalling, run `lull login off` and `lull stop`.
+
 ## Publishing a Knell update
 
 On a Mac with Xcode and GitHub CLI, run `./scripts/update-knell.sh` from this checkout after publishing a stable Knell release. It verifies the ZIP checksum, app version, signing team and notarization before updating the cask. It leaves the commit and push to you.
