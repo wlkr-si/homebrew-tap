@@ -3,8 +3,8 @@
 class Lull < Formula
   desc "Painted screensavers lit by the real sun and moon"
   homepage "https://github.com/wlkr-si/lull"
-  url "https://github.com/wlkr-si/lull/releases/download/v0.3.0/Lull-macos-arm64.tar.gz"
-  sha256 "e5c4dde81122c44c32eb1b0dc337d3a7f0663a7b19fa9c6b53f9fa1596aa0e6f"
+  url "https://github.com/wlkr-si/lull/releases/download/v0.4.0/Lull-macos-arm64.tar.gz"
+  sha256 "a92b498ffb5c4702b81ae58df665751bc4fd22f22aecd91b08288b12b2b215cb"
   license "MIT"
 
   depends_on arch: :arm64
