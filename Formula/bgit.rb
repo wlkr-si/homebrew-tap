@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 class Bgit < Formula
-  desc "Git's everyday commands on every core, with Git's own flags and output"
+  desc "Many of Git's commands, with big reads split between your cores"
   homepage "https://github.com/wlkr-si/bgit"
   license "MIT"
 
