@@ -32,6 +32,14 @@ brew install wlkr-si/tap/lull
 
 Then run `lull start`, and `lull login on` to open it whenever you sign in. Before uninstalling, run `lull login off` and `lull stop`.
 
+## bgit
+
+[bgit](https://github.com/wlkr-si/bgit) runs Git's everyday commands and splits big reads between your cores. It needs an Apple silicon Mac with macOS 15 or later, or 64-bit Intel or AMD Linux. If you have 0.3.0 or older, replace it: those versions can lose work.
+
+```sh
+brew install wlkr-si/tap/bgit
+```
+
 ## Publishing a Knell update
 
 On a Mac with Xcode and GitHub CLI, run `./scripts/update-knell.sh` from this checkout after publishing a stable Knell release. It verifies the ZIP checksum, app version, signing team and notarization before updating the cask. It leaves the commit and push to you.
