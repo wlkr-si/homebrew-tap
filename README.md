@@ -34,7 +34,7 @@ Then run `lull start`, and `lull login on` to open it whenever you sign in. Befo
 
 ## bgit
 
-[bgit](https://github.com/wlkr-si/bgit) runs Git's everyday commands and splits big reads between your cores. It needs an Apple silicon Mac with macOS 15 or later, or 64-bit Intel or AMD Linux. If you have 0.3.0 or older, replace it: those versions can lose work.
+[bgit](https://github.com/wlkr-si/bgit) runs Git's everyday commands and splits big reads between your cores. It needs an Apple silicon Mac with macOS 15 or later, or 64-bit Intel or AMD Linux. If you have 0.4.0 or older, update: 0.4.0 can give a stored password to the wrong server, and the versions before it can lose work.
 
 ```sh
 brew install wlkr-si/tap/bgit
