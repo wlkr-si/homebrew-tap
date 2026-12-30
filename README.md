@@ -1,5 +1,15 @@
 # WLKR.SI Homebrew tap
 
+## Shatter
+
+[Shatter](https://wlkr.si/shatter) captures, marks up and shares screenshots on Apple silicon Macs running macOS 15 or later. Homebrew installs the [signed, notarized app](https://github.com/wlkr-si/shatter/releases/latest) in Applications and links the `shatter` command.
+
+```sh
+brew install --cask wlkr-si/tap/shatter
+```
+
+Open Shatter from Applications and press **Command–Shift–2** to [take a picture](https://github.com/wlkr-si/shatter/blob/main/docs/guide.md). To update, quit Shatter and run `brew upgrade --cask wlkr-si/tap/shatter`. If you enabled launch at login, run `shatter down` before uninstalling.
+
 ## Knell
 
 [Knell](https://wlkr.si/knell) is an auto clicker for Apple silicon Macs running macOS 15 or later. The cask installs the signed, notarized app from the [official release](https://github.com/wlkr-si/knell/releases/latest).
@@ -46,4 +56,4 @@ On a Mac with Xcode and GitHub CLI, run `./scripts/update-knell.sh` from this ch
 
 Review the two changed fields in [Casks/knell.rb](Casks/knell.rb). After publishing, refresh the tap with `brew update` and check it with `brew audit --strict --online --cask wlkr-si/tap/knell` and `brew livecheck --cask wlkr-si/tap/knell`.
 
-[Report a packaging issue](https://github.com/wlkr-si/homebrew-tap/issues) · [Report a Knell issue](https://github.com/wlkr-si/knell/issues)
+[Report a packaging issue](https://github.com/wlkr-si/homebrew-tap/issues) · [Report a Shatter issue](https://github.com/wlkr-si/shatter/issues) · [Report a Knell issue](https://github.com/wlkr-si/knell/issues)
