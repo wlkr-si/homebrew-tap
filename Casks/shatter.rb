@@ -1,6 +1,6 @@
 cask "shatter" do
-  version "0.0.24"
-  sha256 "2a7e651eab577be97ca3f612bf06e93e1f8c18c4177282d2560ca83cd241100a"
+  version "0.0.25"
+  sha256 "39dee87c8392a453b6a8d715dc68e96cf881056b170462d6cdfcb7329b3029d2"
 
   url "https://github.com/wlkr-si/shatter/releases/download/v#{version}/Shatter-#{version}-macos-arm64.zip"
   name "Shatter"
